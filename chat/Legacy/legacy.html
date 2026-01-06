@@ -1,0 +1,47 @@
+e<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Chat</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        #chat {
+            width: 500px;
+            height: 400px;
+            border: 1px solid #ccc;
+            padding: 10px;
+            overflow-y: auto;
+            margin-bottom: 10px;
+        }
+
+        #message {
+            width: 400px;
+            height: 30px;
+            font-size: 16px;
+        }
+
+        button {
+            height: 36px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <h3>Chat Box</h3>
+
+    <div id="chat">
+        <!-- <p>...</p> -->
+    </div>
+
+    <input type="text" id="message" placeholder="Type a message..." />
+    <button id="button" onclick="sendMessage()">Send</button>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

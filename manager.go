@@ -55,7 +55,7 @@ func (m *Manager) rmClient(c *Client) {
 
 func (m *Manager) serveWS(w http.ResponseWriter, r *http.Request) {
 
-	usrName := r.URL.Query().Get("usrName")
+	usrName := r.URL.Query().Get("userName")
 
 	if _, ok := m.usernames[usrName]; ok {
 		log.Println("User is trying to register a username that already exist")
